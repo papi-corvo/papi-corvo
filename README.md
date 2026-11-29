@@ -6,7 +6,7 @@
 
 <!-- Animated Typing SVG (Strictly Tech Focused) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&background=00000000&center=true&vCenter=true&width=600&lines=Indie+Game+and+Web+Developer;Currently+Building+My+Personal+Portfolio;TypeScript+%E2%80%A2+Python+%E2%80%A2+Node.js+%E2%80%A2+Docker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&background=00000000&center=true&vCenter=true&width=600&lines=Indie+Game+and+Web+Developer;Currently+Building+My+Personal+Portfolio;Node.js+%E2%80%A2+Docker" alt="Typing SVG" />
 
 <br><br>
 
@@ -24,11 +24,11 @@
 {
   "developer": "papi-corvo",
   "role": "Indie Game & Web Developer",
-  "location": "Global / Remote",
-  "email": "joshnervela@gmail.com",
-  "status": "🚀 Currently building my personal portfolio",
+  "location": "Lucena City",
+  "email": "joshnervela.tech@gmail.com",
+  "status": "Currently building my personal portfolio",
   "interests": ["Game Development", "Web Design", "System Architecture", "Developer Experience"],
-  "openFor": ["Open-Source Collaboration", "Freelance / Consulting Projects"]
+  "openFor": ["Freelance / Consulting Projects"]
 }
 ```
 
